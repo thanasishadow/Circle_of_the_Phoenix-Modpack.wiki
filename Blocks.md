@@ -41,13 +41,25 @@ Ash Leaves have a very low chance of dropping 1-2 Ash items unless they are harv
 ***
 
 ## Upgrading Runes (9)
+_Note: Each Upgrading Rune has its material on the texture. The image bellow showcases a Diamond Upgrading Rune._
+![](https://i.postimg.cc/gcCz76fH/upgrade.png)
 
 
 Upgrading runes can be used in combination with a Slate Altar to upgrade the materials of fully repaired tools and swords.
 There are 9 types of upgrading runes - Copper, Iron, Bronze, Gold, Diamond, Platinum, Manasteel, Elementium, and Terrasteel. The first 6 can be used with any tier of a Slate Altar while the latter 3 require an Advanced Slate Altar.
 
 To use them, simply place one of them in the center of a Slate Altar and right-click with your tool or sword of choice. If you are using the right material and the tool or sword is fully repaired, its material should ne changed.
-Stone tools/swords can be used with Copper, Iron, or Bronze Upgrading Runes.
-Copper tools/swords can be used with
-tools/swords can be used with
-tools/swords can be used with
+Stone tools/swords can be used with Copper, Iron, Bronze, or Manasteel Upgrading Runes.
+Copper tools/swords can be used with Gold Upgrading Runes
+Iron tools/swords can be used with Diamond Upgrading Runes
+Bronze tools/swords can be used with Platinum Upgrading Runes
+Manasteel tools/swords can be used with either Elementium or Terrasteel Upgrading Runes
+
+***
+
+## Spellready Rune
+![](https://i.postimg.cc/gJrhg6fP/spellready.png)
+
+This block was planned to be used as a way to cast "spells" quickly. Those "spells" would be things like summoning the wither, opening a portal to other dimensions, removing warp, etc.
+
+It was never finished and it currently exists only as a decorative block.
