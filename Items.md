@@ -41,7 +41,8 @@ This item is a crafting ingredient.
 ***
 
 ## Skill Shards (5)
-__Note:There are 5 types of this item, each one has a unique color. The one used bellow is a Hemomancy Skill Shard__
+_Note:There are 5 types of this item, each one has a unique color. The one used bellow is a Hemomancy Skill Shard_
+
 ![](https://i.postimg.cc/0j7HNQPh/chunk.png)
 
 Skill Shards come in 5 different colors, each one signifying a different skill.
@@ -56,7 +57,8 @@ Combining 4 of the same type on a crafting grid will result in the corresponding
 ***
 
 ## Skill Orbs (6)
-__Note:There are 6 types of this item, each one has a unique color. The one used bellow is a Hemomancy Skill Orb__
+_Note:There are 6 types of this item, each one has a unique color. The one used bellow is a Hemomancy Skill Orb_
+
 ![](https://i.postimg.cc/bvdCtLqx/orb.png)
 
 Skill Orbs come in 6 different colors, each one signifying a different skill. All of them except for the first one (Magic) can be crafted by combining 4 Skill Shards of that type on a crafting grid. Magic Skill Orbs can be obtained by throwing 1 Enchanted Lapis Lazuli item into a cauldron containing Mana. They can be used by right-clicking. Upon usage, they will level up a skill and then disappear, depending on their color.
@@ -69,7 +71,7 @@ Warm Grey = Tinkering
 
 ***
 
-##Portable Midnight Rift
+## Portable Midnight Rift
 ![](https://i.postimg.cc/63vMH32T/rift.png)
 
 This item can be obtained through the usage of an Advanced Slate Altar and it can be used by right-clicking. Upon usage, the item will be removed from the player's inventory and a Rift will spawn on the position of the player, inevitably transporting them to The Midnight.
