@@ -1,3 +1,10 @@
+## The Power of Slate
+![](https://i.postimg.cc/RVWKz8Vx/book.png)
+
+**FOR THE LOVE OF GOD, PLEASE READ THIS BEFORE YOU START COMPLAINING ABOUT BEING UNABLE TO CRAFT TOOLS. YOU START WITH IT ALREADY IN YOUR INVENTORY. It lists some recipes which aren't present in JEI!**
+
+***
+
 ## Ash
 ![](https://i.postimg.cc/rmBPcWXS/ash.png)
 
