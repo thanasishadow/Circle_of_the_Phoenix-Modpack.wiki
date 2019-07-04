@@ -83,6 +83,8 @@ This item can be obtained through the usage of an Advanced Slate Altar and it ca
 
 This item can be crafted by combining a number of shapes (which can be crafted using only Chalk Powder) on a Big Crafting Table. It can be used to craft a Logo. It can also be placed as a block but the model is currently broken.
 
+***
+
 ## Logo
 ![](https://i.postimg.cc/CKtvHDKW/logo.png)
 
