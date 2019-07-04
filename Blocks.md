@@ -42,6 +42,7 @@ Ash Leaves have a very low chance of dropping 1-2 Ash items unless they are harv
 
 ## Upgrading Runes (9)
 _Note: Each Upgrading Rune has its material on the texture. The image bellow showcases a Diamond Upgrading Rune._
+
 ![](https://i.postimg.cc/gcCz76fH/upgrade.png)
 
 
