@@ -81,7 +81,7 @@ This item can be obtained through the usage of an Advanced Slate Altar and it ca
 ## Magic Circle
 ![](https://i.postimg.cc/WzcXxvg8/seal.png)
 
-This item can be crafted by combining a number of shapes (which can be crafted using only Chalk Powder) on a Big Crafting Table. It can be used to craft a Logo. It can also be placed as a block but the model is currently broken.
+This item can be crafted by combining some items and a number of shapes (which can be crafted using only Chalk Powder) on a Big Crafting Table. It can be used to craft a Logo. It can also be placed as a block but the model is currently broken.
 
 ***
 
