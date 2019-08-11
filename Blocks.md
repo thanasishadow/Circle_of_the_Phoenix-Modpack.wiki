@@ -36,7 +36,7 @@ Unlike normal logs, Charred Logs are unable to be rotated and they drop 2-4 char
 ## Ash Leaves
 ![](https://i.postimg.cc/0Q4GpCXS/leaves.png)
 
-Ash Leaves have a very low chance of dropping 1-2 Ash items unless they are harvested with a tool with the Silk Touch enchantment, in which case, the block itself will be dropped. Unlike normal leaf blocks, they can not be harvested with shears and they will not disappear if they are not attached to wood blocks. They can be found on Dead Forest biomes, about 17-20 blocks above the ground. For more information, view the Burnt Tree page.
+Ash Leaves have a very low chance of dropping 1-2 Ash items unless they are harvested with a tool with the Silk Touch enchantment, in which case, the block itself will be dropped. Unlike normal leaf blocks, they can not be harvested with shears and they will not disappear if they are not attached to wood blocks. They can be found on Dead Forest biomes, about 14-20 blocks above the ground. For more information, view the Burnt Tree page.
 
 ***
 
