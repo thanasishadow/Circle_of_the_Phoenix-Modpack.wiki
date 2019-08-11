@@ -174,7 +174,7 @@ Per chunk: 1
 
 ***
 
-##Nether
+## Nether
 ![](https://i.postimg.cc/YS1yYbts/2019-08-12-00-50-51.png)
 ### Nether Gold Ore
 
