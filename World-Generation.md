@@ -82,7 +82,7 @@ Mix Height: 14
 
 Max Height:20
 
-Base Block: Ash
+Base Block: [Ash Block](https://github.com/thanasishadow/Circle_of_the_Phoenix-Modpack/wiki/Blocks#ash-block)
 
 Biome Restrictions: [Dead Forest](https://github.com/thanasishadow/Circle_of_the_Phoenix-Modpack/wiki/World-Generation#dead-forest)
 
@@ -91,7 +91,7 @@ Notes: This tree type does not have a sapling variant.
 ***
 
 # ORE GENERATION
-## Vanilla
+## Overworld
 ### Charcoal Ore
 
 Spawns in: Ash Block
@@ -140,7 +140,7 @@ Per chunk: 1
 
 ### Lapis Lazuli Ore & Gold Ore
 
-Spawns in: Stone (Overworld)
+Spawns in: Stone
 
 Shape: Vein (Size 30)
 
@@ -152,7 +152,7 @@ Per chunk: 1
 
 ### Obsidian Gem Ore & Obsidian & Lava
 
-Spawns in: Stone (Overworld)
+Spawns in: Stone
 
 Shape: Vein (Size 40) (70% Obsidian Gem Ore, 25% Obsidian, 5% Lava)
 
@@ -164,7 +164,7 @@ Per chunk: 1
 
 ### History Ore
 
-Spawns in: Stone (Overworld)
+Spawns in: Stone
 
 Shape: Cluster (Size 5)
 
@@ -174,9 +174,11 @@ Per chunk: 1
 
 ***
 
+##Nether
+![](https://i.postimg.cc/YS1yYbts/2019-08-12-00-50-51.png)
 ### Nether Gold Ore
 
-Spawns in: Netherrack (Nether)
+Spawns in: Netherrack
 
 Shape: Cluster (Size 10)
 
@@ -188,7 +190,7 @@ Per chunk: 7
 
 ### Nether Lapis Lazuli Ore
 
-Spawns in: Netherrack (Nether)
+Spawns in: Netherrack
 
 Shape: Cluster (Size 16)
 
@@ -200,7 +202,7 @@ Per chunk: 7
 
 ### Nether Red Diamond Ore
 
-Spawns in: Nethrrack (Nether)
+Spawns in: Nethrrack
 
 Shape: Cluster (Size 7)
 
@@ -212,7 +214,7 @@ Per Chunk: 7
 
 ### Nether Galena Ore (Lead/Silver)
 
-Spawns in: Netherrack (Nether)
+Spawns in: Netherrack
 
 Shape: Cluster (Size 13)
 
@@ -224,7 +226,7 @@ Per chunk: 8
 
 ### Nether Redstone Ore
 
-Spawns in: Netherrack (Nether)
+Spawns in: Netherrack
 
 Shape: Cluster (Size 10)
 
@@ -236,7 +238,7 @@ Per chunk: 8
 
 ### Nether Copper Ore
 
-Spawns in: Netherrack (Nether)
+Spawns in: Netherrack
 
 Shape: Cluster (Size 20)
 
@@ -248,7 +250,7 @@ Per chunk: 8
 
 ### Nether Platinum Ore
 
-Spawns in: Netherrack (Nether)
+Spawns in: Netherrack
 
 Shape: Cluster (Size 7)
 
@@ -260,7 +262,7 @@ Per chunk: 4
 
 ### Nether Tin Ore
 
-Spawns in: Netherrack (Nether)
+Spawns in: Netherrack
 
 Shape: Cluster (Size 22)
 
@@ -272,10 +274,177 @@ Per chunk: 7
 
 ### Nether Emerald Ore
 
-Spawns in: Netherrack (Nether)
+Spawns in: Netherrack
 
 Shape: Cluster (Size 8)
 
 Y level: 15 - 125
 
 Per chunk: 4
+
+***
+
+##Twilight Forest
+### Garnet Ore
+
+Spawns in: Stone
+
+Shape: Cluster (Size 4)
+
+Y level: 0 - 50
+
+Per chunk: 1
+
+***
+
+### Nuummite Ore
+
+Spawns in: Stone
+
+Shape: Cluster (Size 4)
+
+Y level: 0 - 50
+
+Per chunk: 1
+
+***
+
+### Tiger's Eye Ore
+
+Spawns in: Stone
+
+Shape: Cluster (Size 4)
+
+Y level: 0 - 50
+
+Per chunk: 1
+
+***
+
+### Tourmaline Ore
+
+Spawns in: Stone
+
+Shape: Cluster (Size 4)
+
+Y level: 0 - 50
+
+Per chunk: 1
+
+***
+
+### Bloodstone Ore
+
+Spawns in: Stone
+
+Shape: Cluster (Size 4)
+
+Y level: 0 - 50
+
+Per chunk: 1
+
+***
+
+### Jasper Ore
+
+Spawns in: Stone
+
+Shape: Cluster (Size 4)
+
+Y level: 0 - 50
+
+Per chunk: 1
+
+***
+
+### Malachite Ore
+
+Spawns in: Stone
+
+Shape: Cluster (Size 4)
+
+Y level: 0 - 50
+
+Per chunk: 1
+
+***
+
+### Amethyst Ore
+
+Spawns in: Stone
+
+Shape: Cluster (Size 4)
+
+Y level: 0 - 50
+
+Per chunk: 1
+
+***
+
+### Alexandrite Ore
+
+Spawns in: Stone
+
+Shape: Cluster (Size 4)
+
+Y level: 0 - 50
+
+Per chunk: 1
+
+***
+
+### Prosperity Ore
+
+Spawns in: Stone
+
+Shape: Cluster (Size 8)
+
+Y level: 0 - 30
+
+Per chunk: 2
+
+***
+
+## Ore Generation Notes
+Ores follow their normal generation/spawning rules unless they are listed above or are duplicates (e.g Copper ore & Nether Copper Ore).
+
+***
+
+# STRUCTURES
+## Structure A - "Desert Rock"
+
+![](https://i.postimg.cc/YS1yYbts/2019-08-12-00-50-51.png)
+
+Loot: Golden Pedestal, Gold Upgrading Rune
+
+Dimension: Overworld
+
+***
+
+## Structure B - "Protection Circle"
+
+![](https://i.postimg.cc/prgD0MZY/2019-08-12-00-47-19.png)
+
+Loot: Redstone Candles, Iron Candle Stands, Slate Table, Potion
+
+Dimension: Overworld
+
+***
+
+## Structure C - "Ritual Skull"
+
+![](https://i.postimg.cc/ZnyNvDS9/2019-08-12-00-47-46.png)
+
+Loot: Bone Blocks
+
+Dimension: Overworld
+
+***
+
+## Structure D - "Midnight Dark Druid Altar"
+
+![](https://i.postimg.cc/Bb8Tcnxn/2019-08-12-00-46-11.png)
+
+Loot: Dark Druid Altar (Only way of finding one)
+
+Dimension: The Midnight
