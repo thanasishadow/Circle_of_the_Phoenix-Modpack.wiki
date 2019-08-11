@@ -12,7 +12,7 @@ Underground Blocks: [Stone](https://minecraft.gamepedia.com/Stone), [Ash](https:
 
 Plants: None
 
-Trees: Burnt Trees
+Trees: [Burnt Trees](https://github.com/thanasishadow/Circle_of_the_Phoenix-Modpack/wiki/World-Generation#burnt-tree)
 
 Mobs: [Will O' Wisp](https://www.curseforge.com/minecraft/mc-mods/ladysnake-illuminations), [Skeleton Horse](https://minecraft.gamepedia.com/Skeleton_Horse), [Skeleton](https://minecraft.gamepedia.com/Skeleton), [Deer](https://www.curseforge.com/minecraft/mc-mods/betteranimalsplus), [Mist Woolf](http://benimatic.com/tfwiki/index.php?title=Mist_Wolf)
 
@@ -72,12 +72,210 @@ Notes: The biome does not generate. (This is not intentional)
 # TREES
 ## Burnt Tree
 
-![]()
+![](https://i.postimg.cc/kgVMXy1R/2019-08-11-23-07-45.png)
 
 Leaf Block: [Ash Leaves](https://github.com/thanasishadow/Circle_of_the_Phoenix-Modpack/wiki/Blocks#ash-leaves)
+
 Log Block: [Charred Log](https://github.com/thanasishadow/Circle_of_the_Phoenix-Modpack/wiki/Blocks#charred-log)
+
 Mix Height: 14
+
 Max Height:20
+
 Base Block: Ash
-Biome Restrictions: Dead Forest
+
+Biome Restrictions: [Dead Forest](https://github.com/thanasishadow/Circle_of_the_Phoenix-Modpack/wiki/World-Generation#dead-forest)
+
 Notes: This tree type does not have a sapling variant.
+
+***
+
+# ORE GENERATION
+## Vanilla
+### Charcoal Ore
+
+Spawns in: Ash Block
+
+Shape: Cluster (Size 30)
+
+Y level: 0 - 100
+
+Per chunk: 9
+
+***
+
+### Iron Ore & Cobblestone
+
+Spawns in: Stone
+
+Shape: Geode (40.9% Iron Ore, 59.1% Cobblestone)
+
+Y level: 20 - 70
+
+Per chunk: 4
+
+***
+
+### Molten Gold & Obsidian
+
+Spawns in: Stone
+
+Shape: Geode (30% Molten Gold, 70% Obsidian)
+
+Y level: 0 - 30
+
+Per chunk: 0.20 (20% chance to generate on each chunk)
+
+### Redstone Ore
+
+Spawns in: Stone
+
+Shape: Vein (Size 40)
+
+Y level: 5 - 30
+
+Per chunk: 1
+
+***
+
+### Lapis Lazuli Ore & Gold Ore
+
+Spawns in: Stone (Overworld)
+
+Shape: Vein (Size 30)
+
+Y level: 25 - 65 (45 is the optimal Y level) 
+
+Per chunk: 1
+
+***
+
+### Obsidian Gem Ore & Obsidian & Lava
+
+Spawns in: Stone (Overworld)
+
+Shape: Vein (Size 40) (70% Obsidian Gem Ore, 25% Obsidian, 5% Lava)
+
+Y level: 19 - 35 (27 is the optimal Y level)
+
+Per chunk: 1
+
+***
+
+### History Ore
+
+Spawns in: Stone (Overworld)
+
+Shape: Cluster (Size 5)
+
+Y level: 0 - 20
+
+Per chunk: 1
+
+***
+
+### Nether Gold Ore
+
+Spawns in: Netherrack (Nether)
+
+Shape: Cluster (Size 10)
+
+Y level: 15 - 125
+
+Per chunk: 7
+
+***
+
+### Nether Lapis Lazuli Ore
+
+Spawns in: Netherrack (Nether)
+
+Shape: Cluster (Size 16)
+
+Y level: 15 - 125
+
+Per chunk: 7
+
+***
+
+### Nether Red Diamond Ore
+
+Spawns in: Nethrrack (Nether)
+
+Shape: Cluster (Size 7)
+
+Y level: 15 - 125
+
+Per Chunk: 7
+
+***
+
+### Nether Galena Ore (Lead/Silver)
+
+Spawns in: Netherrack (Nether)
+
+Shape: Cluster (Size 13)
+
+Y level: 15 - 125
+
+Per chunk: 8
+
+***
+
+### Nether Redstone Ore
+
+Spawns in: Netherrack (Nether)
+
+Shape: Cluster (Size 10)
+
+Y level: 15 - 125
+
+Per chunk: 8
+
+***
+
+### Nether Copper Ore
+
+Spawns in: Netherrack (Nether)
+
+Shape: Cluster (Size 20)
+
+Y level: 15 - 125
+
+Per chunk: 8
+
+***
+
+### Nether Platinum Ore
+
+Spawns in: Netherrack (Nether)
+
+Shape: Cluster (Size 7)
+
+Y level: 15 - 125
+
+Per chunk: 4
+
+***
+
+### Nether Tin Ore
+
+Spawns in: Netherrack (Nether)
+
+Shape: Cluster (Size 22)
+
+Y level: 15 - 125
+
+Per chunk: 7
+
+***
+
+### Nether Emerald Ore
+
+Spawns in: Netherrack (Nether)
+
+Shape: Cluster (Size 8)
+
+Y level: 15 - 125
+
+Per chunk: 4
