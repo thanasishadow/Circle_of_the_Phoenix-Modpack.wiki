@@ -96,3 +96,8 @@ This item can be crafted by combining some items and a number of shapes (which c
 ![](https://i.postimg.cc/CKtvHDKW/logo.png)
 
 This is a decorative item.
+
+## Music Discs
+![](https://i.postimg.cc/nrZsMV0W/2019-08-11-23-11-43.png)
+
+They can be used a regular music discs. But unlike the vanilla ones, they have to be crafted.
