@@ -284,7 +284,7 @@ Per chunk: 4
 
 ***
 
-##Twilight Forest
+## Twilight Forest
 ### Garnet Ore
 
 Spawns in: Stone
