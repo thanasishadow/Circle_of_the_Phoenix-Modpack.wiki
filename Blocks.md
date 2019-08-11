@@ -64,3 +64,17 @@ Manasteel tools/swords can be used with either Elementium or Terrasteel Upgradin
 This block was planned to be used as a way to cast "spells" quickly. Those "spells" would be things like summoning the wither, opening a portal to other dimensions, removing warp, etc.
 
 It was never finished and it currently exists only as a decorative block.
+
+***
+
+## Nether ores
+![](https://i.postimg.cc/YS1yYbts/2019-08-12-00-50-51.png)
+
+They spawn in the Nether, from Y:15 to Y:125
+
+***
+
+## History Ore
+![](https://i.postimg.cc/1XH8Fxd3/2019-08-12-00-51-46.png)
+
+History ores have a small chance (1%) to drop each lore page.
